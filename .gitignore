@@ -1,0 +1,34 @@
+# Environment & secrets (NEVER commit real keys)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+backend/venv/
+
+# Build outputs
+dist/
+dist-ssr/
+**/dist/
+**/dist-ssr/
+
+# Python caches & tests
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local runtime storage & user data
+backend/library.db
+backend/library.db-*
+backend/chroma_db/
+backend/extracted_docs/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
